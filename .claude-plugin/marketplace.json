@@ -1,0 +1,17 @@
+{
+  "name": "dataforce-plugin",
+  "owner": {
+    "name": "Simplicity Labs",
+    "email": "admin@simplicitylabs.io"
+  },
+  "metadata": {
+    "description": "Dataforce MCP plugin marketplace. One plugin: the Dataforce MCP server for Claude Code, Codex, Cursor, and any MCP-speaking agent."
+  },
+  "plugins": [
+    {
+      "name": "dataforce",
+      "source": "./",
+      "description": "Dataforce MCP — Shopify orders, stock summaries, Google Ads, cross-channel reports. OAuth login on first use."
+    }
+  ]
+}

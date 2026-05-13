@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dataforce": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://dataforce.simplicitylabs.io/api/mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "dataforce",
+  "description": "Dataforce MCP — query your Shopify orders, stock, and Google Ads from any MCP client. Installs the remote MCP server config and runs OAuth login on first use.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ronan Connolly",
+    "email": "admin@simplicitylabs.io"
+  },
+  "homepage": "https://dataforce.simplicitylabs.io",
+  "repository": "https://github.com/RonanCodes/dataforce-plugin",
+  "license": "MIT",
+  "keywords": ["mcp", "dataforce", "shopify", "google-ads", "e-commerce", "claude-code"],
+  "category": "data"
+}
