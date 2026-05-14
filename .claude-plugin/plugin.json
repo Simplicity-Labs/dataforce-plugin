@@ -7,7 +7,7 @@
     "email": "admin@simplicitylabs.io"
   },
   "homepage": "https://dataforce.simplicitylabs.io",
-  "repository": "https://github.com/RonanCodes/dataforce-plugin",
+  "repository": "https://github.com/Simplicity-Labs/dataforce-plugin",
   "license": "MIT",
   "keywords": ["mcp", "dataforce", "shopify", "google-ads", "e-commerce", "claude-code"],
   "category": "data"

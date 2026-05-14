@@ -15,7 +15,7 @@ Login is OAuth. Click "Authorize Dataforce" once in your browser, and the agent 
 ## Install (Claude Code)
 
 ```
-/plugin marketplace add RonanCodes/dataforce-plugin
+/plugin marketplace add Simplicity-Labs/dataforce-plugin
 /plugin install dataforce@dataforce-plugin
 ```
 
@@ -64,7 +64,7 @@ This repo IS the plugin. The MCP server itself lives in a separate (private) rep
 To work on the plugin:
 
 ```
-git clone https://github.com/RonanCodes/dataforce-plugin
+git clone https://github.com/Simplicity-Labs/dataforce-plugin
 cd dataforce-plugin
 # edit .mcp.json, skills/, or .claude-plugin/plugin.json
 ```
@@ -80,4 +80,4 @@ To test locally without publishing:
 
 - App: https://dataforce.simplicitylabs.io
 - Docs: https://dataforce.simplicitylabs.io/docs
-- Issues: https://github.com/RonanCodes/dataforce-plugin/issues
+- Issues: https://github.com/Simplicity-Labs/dataforce-plugin/issues
